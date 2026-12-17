@@ -2,6 +2,8 @@
 
 An iPhone/iPad **table captioner** for a social setting: several people talking, one person who can no longer hear (hearing aids gone, no lip-reading or SASL in time) but can still read. Fluister listens on this device, transcribes on this device, and shows who said what.
 
+This repository is listed on [truter.world](https://truter.world).
+
 The Mac was the workshop. This app is the product shape: a large transcript, a **Start listening** button (Apple requires a tap before the microphone turns on), and **Afrikaans | English** for the UI.
 
 Fluister (“to whisper” in Afrikaans) is DigiPhyte’s South African Whisper: Afrikaans, South African English, and the code-switching that is everyday SA speech. Stock Whisper drifts Afrikaans toward Dutch. This model does not. Audio never leaves the process.
